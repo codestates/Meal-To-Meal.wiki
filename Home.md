@@ -3,7 +3,7 @@
   - [Worklog](https://github.com/codestates/im33project19/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/im33project19/wiki/Team-Rule)
 - 기획
-  - [Requirements](https://github.com/codestates/im33project19/wiki)
+  - [Requirements](https://github.com/codestates/im33project19/wiki/Requirements)
   - [DB schema](hhttps://github.com/codestates/im33project19/wiki) 
   - [Wireframe](https://github.com/codestates/im33project19/wiki)
   - [UI Design](https://github.com/codestates/im33project19/wiki)
