@@ -1,7 +1,7 @@
 - [홈](https://github.com/codestates/im33project19/wiki)
 - 팀
   - [Worklog](https://github.com/codestates/im33project19/wiki/Worklog)
-  - [Team Rule](https://github.com/codestates/im33project19/wiki)
+  - [Team Rule](https://github.com/codestates/im33project19/wiki/Team-Rule)
 - 기획
   - [Requirements](https://github.com/codestates/im33project19/wiki)
   - [DB schema](hhttps://github.com/codestates/im33project19/wiki) 
