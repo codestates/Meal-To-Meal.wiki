@@ -6,7 +6,7 @@
   - [Requirements](https://github.com/codestates/im33project19/wiki/Requirements)
   - [DB schema](https://github.com/codestates/im33project19/wiki/DB-schema) 
   - [Wireframe](https://github.com/codestates/im33project19/wiki/Wireframe)
-  - [UI Design](https://github.com/codestates/im33project19/wiki)
+  - [UI Design](https://github.com/codestates/im33project19/wiki/UI-Design)
   - [Final App View](https://github.com/codestates/im33project19/wiki)
   - [API](https://github.com/codestates/im33project19/wiki)
   - [Flow Chart](https://github.com/codestates/im33project19/wiki)
