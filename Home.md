@@ -7,7 +7,7 @@
   - [DB schema](https://github.com/codestates/im33project19/wiki/DB-schema) 
   - [Wireframe](https://github.com/codestates/im33project19/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/im33project19/wiki/UI-Design)
-  - [Final App View](https://github.com/codestates/im33project19/wiki)
+  - [Final App View](https://github.com/codestates/im33project19/wiki/Final-APP-View)
   - [API](https://github.com/codestates/im33project19/wiki)
   - [Flow Chart](https://github.com/codestates/im33project19/wiki)
   - [System Architecture](https://github.com/codestates/im33project19/wiki)
