@@ -29,8 +29,8 @@
 
 예시
 ```shell
-FEAT: Add get data api function
-!BREAKING CHANGE: change API arguments
+FIX: 포스트 삭제 시 지도에 실시간 반영 안 되는 에러 수정
+myInfoFixModal 컴포넌트의 addMarkderHandler함수를 useEffect안으로 이동
 ```
 
 1. 사용할 단어의 목록 (대문자로 작성)
