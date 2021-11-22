@@ -90,7 +90,7 @@
 
 ### ❄️ 노서정
 [![](https://img.shields.io/badge/Github-anniemon-%23660099?style=for-the-badge&logo=github)](https://github.com/anniemon)
-#### 🙋 About: 사실은 백엔드 고수, 뼈발자
+#### 🙋 About: 떠오르는 빌런계의 다크호스, 사실은 백엔드 고수, 뼈발자
 #### 🔨 Position: Back-End
 #### 📝 Stack: 
 - Sequelize
@@ -133,7 +133,7 @@
 
 ### ☔ 임현성
 [![](https://img.shields.io/badge/Github-Hendrix1995-%23DD4A68?style=for-the-badge&logo=github)](https://github.com/Hendrix1995)
-#### 🙋 About: CSS 빌런, 잠이 뭐에요??  
+#### 🙋 About: 폭주족 CSS 빌런, 잠이 뭐에요??  
 #### 🔨 Position: Front-End
 #### 📝 Stack:
 - Axios
