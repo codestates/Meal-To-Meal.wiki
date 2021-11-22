@@ -5,10 +5,12 @@
 토 (12/4, 12/18) ⇒ 10시 — 12시, 2시 — 6시
 토 (11/27, 12/11) ⇒ 2시 — 6시
 ```
-
+- 12시 (넘어서는 새로운 작업 실행 금지)
+- 무조건 퇴근시간: 2시
 - 쉬는 시간: 작업중에는 2시간 마다 10분 휴식, 점심시간 12시-1시, 저녁시간 6시-8시 반
 - 휴일: 일요일은 자율
 - 회의 시간: 아침 10시 ⇒ 회의 및 코드 리뷰, PR, 마일스톤, 태스크카드
+- 퇴근 후 매일 dev-log, error-log 작성
 
 ## 커뮤니케이션 규칙
 - 의견이 갈릴 경우 최소 30분 토의 뒤에 팀장이 최종 결정한다(물리👊🏻).
@@ -56,6 +58,8 @@ FEAT: Add get data api function
 | master | master | 프로덕션 스냅샷<br/> 가장 최신의 배포된 버전 |
 | dev | dev |  	개발 단계에서의 기본 브랜치 |
 | feature | feature/이슈번호-이름 <br/> feature/1-branch-name | dev에 병합 |
+| release | release/이슈번호-이름 <br/> release/1-branch-name | 배포할 때 |
+| hot-fix | hot-fix/이슈번호-이름 <br/> hot-fix/1-branch-name | 배포하고 나서 급한 수정 |
 
 ## PR 형식
 
