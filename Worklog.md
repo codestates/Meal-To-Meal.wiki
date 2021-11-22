@@ -133,7 +133,7 @@
 
 ### ☔ 임현성
 [![](https://img.shields.io/badge/Github-Hendrix1995-%23DD4A68?style=for-the-badge&logo=github)](https://github.com/Hendrix1995)
-#### 🙋 About: 폭주족 CSS 빌런, 잠이 뭐에요??  
+#### 🙋 About: 브레이크 없는 폭주족, CSS 빌런, 잠이 뭐에요??  
 #### 🔨 Position: Front-End
 #### 📝 Stack:
 - Axios
