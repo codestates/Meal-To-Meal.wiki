@@ -9,7 +9,7 @@
   - [UI Design](https://github.com/codestates/im33project19/wiki/UI-Design)
   - [Final App View](https://github.com/codestates/im33project19/wiki/Final-APP-View)
   - [API](https://github.com/codestates/im33project19/wiki)
-  - [Flow Chart](https://github.com/codestates/im33project19/wiki)
+  - [Flow Chart](https://github.com/codestates/im33project19/wiki/Flow-Chart)
   - [System Architecture](https://github.com/codestates/im33project19/wiki)
 
 - [기술 레퍼런스](https://github.com/codestates/im33project19/wiki)
