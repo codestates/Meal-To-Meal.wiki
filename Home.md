@@ -4,7 +4,7 @@
   - [Team Rule](https://github.com/codestates/im33project19/wiki/Team-Rule)
 - 기획
   - [Requirements](https://github.com/codestates/im33project19/wiki/Requirements)
-  - [DB schema](hhttps://github.com/codestates/im33project19/wiki) 
+  - [DB schema](https://github.com/codestates/im33project19/wiki/DB-schema) 
   - [Wireframe](https://github.com/codestates/im33project19/wiki)
   - [UI Design](https://github.com/codestates/im33project19/wiki)
   - [Final App View](https://github.com/codestates/im33project19/wiki)
