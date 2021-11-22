@@ -35,7 +35,7 @@
         <summary>Frontend</summary>
             <div markdown="1">
                 <ul>
-                    <li></li>
+                    <li>작성중..</li>
                  
                 </ul>
             </div>
@@ -79,7 +79,7 @@
         <summary>Server</summary>
             <div markdown="1">
                 <ul>
-                    <li> </li>
+                    <li>작성중..</li>
                    
                 </ul>
             </div>
@@ -123,7 +123,7 @@
         <summary>Server</summary>
             <div markdown="1">
                 <ul>
-                    <li></li>
+                    <li>작성중..</li>
            
                 </ul>
             </div>
@@ -167,7 +167,7 @@
         <summary>Frontend</summary>
             <div markdown="1">
                 <ul>
-                    <li></li>
+                    <li>작성중..</li>
                  
                 </ul>
             </div>
