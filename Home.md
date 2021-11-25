@@ -1,14 +1,3 @@
-- [홈](https://github.com/codestates/im33project19/wiki)
-- 팀
-  - [Worklog](https://github.com/codestates/im33project19/wiki/Worklog)
-  - [Team Rule](https://github.com/codestates/im33project19/wiki/Team-Rule)
-- 기획
-  - [Requirements](https://github.com/codestates/im33project19/wiki/Requirements)
-  - [DB schema](https://github.com/codestates/im33project19/wiki/DB-schema) 
-  - [UI Design](https://github.com/codestates/im33project19/wiki/UI-Design)
-  - [Final App View](https://github.com/codestates/im33project19/wiki/Final-APP-View)
-  - [API](https://github.com/codestates/im33project19/wiki)
-  - [Flow Chart](https://github.com/codestates/im33project19/wiki/Flow-Chart)
-  - [System Architecture](https://github.com/codestates/im33project19/wiki/System-Architecture)
-
-- [기술 레퍼런스](https://github.com/codestates/im33project19/wiki/%EA%B8%B0%EC%88%A0-%EB%A0%88%ED%8D%BC%EB%9F%B0%EC%8A%A4)
+내가 먹은 맛있는 한 끼를
+다른 사람에게도 나눌 수 있는
+Meal to Meal 서비스입니다
