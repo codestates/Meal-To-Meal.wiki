@@ -7,7 +7,7 @@
   - [DB schema](https://github.com/codestates/im33project19/wiki/DB-schema) 
   - [UI Design](https://github.com/codestates/im33project19/wiki/UI-Design)
   - [Final App View](https://github.com/codestates/im33project19/wiki/Final-APP-View)
-  - [API](https://github.com/codestates/im33project19/wiki)
+  - [API](https://github.com/codestates/MealtoMeal/wiki/API)
   - [Flow Chart](https://github.com/codestates/im33project19/wiki/Flow-Chart)
   - [System Architecture](https://github.com/codestates/im33project19/wiki/System-Architecture)
 
