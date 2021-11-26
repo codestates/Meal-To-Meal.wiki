@@ -52,7 +52,7 @@ myInfoFixModal 컴포넌트의 addMarkderHandler함수를 useEffect안으로 이
 
 | 종류 | 사용패턴 | 특징 |
 |------|-------|---------|
-| master | master | 프로덕션 스냅샷<br/> 가장 최신의 배포된 버전 |
+| main | main | 프로덕션 스냅샷<br/> 가장 최신의 배포된 버전 |
 | dev | dev |  	개발 단계에서의 기본 브랜치 |
 | feature | feature/이슈번호-이름 <br/> feature/1-branch-name | dev에 병합 |
 | release | release/이슈번호-이름 <br/> release/1-branch-name | 배포할 때 |
