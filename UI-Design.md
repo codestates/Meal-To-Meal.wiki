@@ -1,5 +1,11 @@
 - [miro 링크](https://miro.com/app/board/o9J_lh0mMz4=/?invite_link_id=828496525990)
 
+### 모바일 버전
+![스크린샷 2021-12-02 오후 2 19 55](https://user-images.githubusercontent.com/83822798/144362472-51d7d834-06e0-4e56-b4d0-421ce0a5409f.png)
+
+### 데스크탑 버전
+![스크린샷 2021-12-02 오후 2 20 06](https://user-images.githubusercontent.com/83822798/144362537-e657619f-7177-46ce-a3c6-ea7c0f9d981b.png)
+
 ### 랜딩페이지
 ![스크린샷 2021-11-25 오후 11 46 12](https://user-images.githubusercontent.com/83822798/143462374-63e1c7de-c4fd-4f0a-9009-c1c44e45cac4.png)
 
