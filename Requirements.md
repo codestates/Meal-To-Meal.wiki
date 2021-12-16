@@ -1,6 +1,6 @@
 ## 😃 Bare minimum requirements
 
-- [ ]  랜딩페이지
+- [x]  랜딩페이지
 - [x]  구글맵 API를 이용한 지도 페이지
 - [x]  고유 마커 찍고 infowindow로 모달 띄우기
 - [x]  로그인 없이 체험할 수 있는 기능
