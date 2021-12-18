@@ -46,7 +46,7 @@
 ----
 ### ⚡ 진성준
 [![](https://img.shields.io/badge/Github-Jin--sungjun-%23AAF0D1?style=for-the-badge&logo=github)](https://github.com/Jin-sungjun)
-#### 🙋 About: 우린 깐부잖아...!, 우리의 백엔드
+#### 🙋 About: 우린 깐부잖아...! 우리의 백엔드
 #### 🔨 Position: Back-End
 #### 📝 Stack:
 - Node.js[express,Jwt]
@@ -141,7 +141,7 @@
 
 ### ☔ 임현성
 [![](https://img.shields.io/badge/Github-Hendrix1995-%23DD4A68?style=for-the-badge&logo=github)](https://github.com/Hendrix1995)
-#### 🙋 About: 브레이크 없는 폭주족, CSS 빌런, 잠이 뭐에요??  
+#### 🙋 About: 브레이크 없는 폭주족, CSS 빌런, 잠이 뭐예요??  
 #### 🔨 Position: Front-End
 #### 📝 Stack:
 - Axios
