@@ -49,11 +49,11 @@
 #### 🙋 About: 우린 깐부잖아...!, 우리의 백엔드
 #### 🔨 Position: Back-End
 #### 📝 Stack:
-- Sequelize
-- Node[+js,express,Crypto]
-- JWT
-- MySQL
-- AWS[+EC2,RDS,S3,CodePipeline,CodeDeploy]
+- Node.js[express,Jwt]
+- MySQL,Sequelize
+- AWS[+EC2,RDS,S3,Route53,CloudFront]
+- I'mport
+
 #### 💯Contributions
 
 <details>
@@ -78,7 +78,11 @@
         <summary>Server</summary>
             <div markdown="1">
                 <ul>
-                    <li>작성중..</li>
+                    <li>서버 배포</li>
+<li>Payments Controller 결제 검증 및 결제 완료 구현 </li>
+<li>Review Controller 등록 구현</li>
+<li>Menu Controller 등록,삭제 구현</li>
+<li>Store Controller 등록,수정,삭제 구현</li>
                 </ul>
             </div>
         </details>
