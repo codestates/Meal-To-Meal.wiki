@@ -41,7 +41,6 @@
 
 # Auth
 ![auth](https://user-images.githubusercontent.com/77934912/146569649-b9efabf4-a5a9-4d83-9800-d48073a03ce9.PNG)
-![emailverification](https://user-images.githubusercontent.com/77934912/146569653-da01295b-4be1-4b77-96e9-900d06244fda.PNG)
 ![kakaoauth](https://user-images.githubusercontent.com/77934912/146569654-3c7b74af-ddb7-4c91-9f40-7e6a048fe3f5.PNG)
 ![phoneverification](https://user-images.githubusercontent.com/77934912/146569656-677f3f80-3940-489a-88d9-77a3b7dc2c0d.PNG)
 
