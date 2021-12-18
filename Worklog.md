@@ -98,10 +98,14 @@
 #### 🔨 Position: Back-End
 #### 📝 Stack: 
 - Sequelize
-- Node[+js,express,Crypto]
+- Node JS
+- Express
+- Bcrpyt
 - JWT
 - MySQL
-- AWS[+EC2,RDS,S3,CodePipeline,CodeDeploy]
+- AWS S3
+- Twilio
+- Axios
 #### 💯 Contributions
 <details>
  <summary>Works</summary>
