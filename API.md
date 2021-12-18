@@ -47,6 +47,4 @@
 # Payment
 ![payment](https://user-images.githubusercontent.com/77934912/146569696-3ac3dba6-4154-4c92-9fee-00b5e0454b87.PNG)
 
-# Ranking
-![ranking](https://user-images.githubusercontent.com/77934912/146569687-7fa38725-f774-401e-aace-0f3a8bc3e6bb.PNG)
 
