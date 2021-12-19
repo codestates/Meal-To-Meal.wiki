@@ -1,4 +1,4 @@
-- [API 문서 Gitbook 링크](https://app.gitbook.com/invite/CRkT4EmgcIJcD6nBH93t/zhliBvWda2vGyL0VhY6q)
+- [API 문서 Gitbook 링크](https://app.gitbook.com/s/DF5mrh0DajZzMKygWl11/mealtomeal/user/undefined)
 
 # User 
 ![emailcheck](https://user-images.githubusercontent.com/77934912/146549330-2017a9e0-d33f-4eb0-bd81-857400ffbf9a.PNG)
