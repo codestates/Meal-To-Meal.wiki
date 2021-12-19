@@ -1,3 +1,3 @@
-![image](https://user-images.githubusercontent.com/83822798/146331034-5059de5e-74ba-4975-ac7c-479ae9fd997c.png)
+![dbschema](https://user-images.githubusercontent.com/77934912/146668285-9c983b89-7ae0-469f-951c-b17bbc1d6846.PNG)
 
 - [dbdiagram 링크](https://dbdiagram.io/d/619b1efb02cf5d186b615228)
