@@ -5,12 +5,15 @@
 #### 🙋 About: 두목님, 과로사 억제기
 #### 🔨 Position: Front-End
 #### 📝 Stack: 
-- Axios
-- React
-- React-Hooks
-- ReactRouter
 - JavaScript
-- Styled Component
+- SASS
+- React
+- React S3
+- KAKAO LOGIN API
+- GOOGLE MAPS API
+- AXIOS
+- UUID
+
 #### 💯 Contributions
 
 <details>
@@ -35,7 +38,41 @@
         <summary>Frontend</summary>
             <div markdown="1">
                 <ul>
-                    <li>작성중..</li>
+<li>Google Maps API<br/> </li>
+    - 지도를 화면에 랜더링 <br/>
+    - 가게 카테고리에 맞게 지도에 마커 띄우기
+<li>카카오 소셜 로그인 <br/> </li>
+     - 클라이언트에서 토큰 받아오고 리다이렉트 시키는 기능 구현          
+<li>StoreInfo 가게 정보 페이지 <br/> </li>
+   - 페이지 구성 및 css 반응형 <br/>
+    - 가게 정보 조회 기능 구현 <br/>
+    - 리뷰 내역 조회 기능 구현 <br/>
+<li>ShareCart 나눔카트 페이지 <br/> </li>
+ - 페이지 구성 및 css 반응형 <br/>
+    - 나눔카트 정보 조회 기능 구현 <br/>
+<li>Policy 이용약관 모달 <br/> </li>
+ - 페이지 구성 및 css 반응형
+<li>Withdrawal 회원탈퇴 페이지 <br/> </li>
+  - 페이지 구성 및 css 반응형 <br/>
+    - 회원탈퇴 기능 구현
+<li>ReviewUploadModal 리뷰 등록 모달 <br/> </li>
+- 페이지 구성 및 css 반응형 <br/>
+    - 리뷰 등록 기능 구현
+<li>MyPage 마이페이지 <br/> </li>
+   - 리뷰 내역 조회 기능 구현 <br/>
+    - 휴대폰 인증 모달 구성 및 css 반응형 <br/>
+    - 휴대폰 인증 등록 기능 구현 <br/>
+    - 휴대폰 인증 상태 유지 <br/>
+<li>Management 사장님 가게 페이지 <br/> </li>
+ - 사장님 가게 등록 기능 구현 <br/>
+    - 사장님 가게 수정 기능 구현 <br/>
+    - 사장님 가게 삭제 기능 구현 <br/>
+<li>UserMeal 페이지 <br/> </li>
+    - css 반응형 <br/>
+    - 주문내역이 없을 시의 조회 기능 구현 <br/>
+<li>MyDonation 페이지 <br/> </li>
+ - 페이지 구성 및 css 반응형 <br/>
+    - 기부 내역 조회 기능 구현 <br/>
                 </ul>
             </div>
         </details>
