@@ -79,10 +79,11 @@
             <div markdown="1">
                 <ul>
                     <li>서버 배포</li>
-<li>Payments Controller 결제 검증 및 결제 완료 구현 </li>
-<li>Review Controller 등록 구현</li>
-<li>Menu Controller 등록,삭제 구현</li>
-<li>Store Controller 등록,수정,삭제 구현</li>
+<li>AWS Route53 과 CloudFront 를 이용한 Https 환경에서 EC2를 이용한 서버 배포 및 S3를 이용한 정적 웹사이트 배포 </li>
+<li>I’mport를 이용한 결제시스템 데이터 전송  및 결제 검증, 결제완료 구현</li>
+<li>가게 수정시 메뉴 등록,삭제 기능 구현</li>
+<li>가게 등록 및 정보수정,삭제 기능 구현</li>
+<li>카카오 소셜로그인 회원가입 구현 및 로그인시 DB저장 방식 변경</li>
                 </ul>
             </div>
         </details>
