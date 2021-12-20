@@ -1,2 +1,1 @@
 ![스크린샷 2021-12-18 오전 10 26 00](https://user-images.githubusercontent.com/83822798/146624375-6e0ff9ab-b25f-4abe-88f7-199d7929952d.png)
-- [cloudcraft 링크](https://app.cloudcraft.co/view/10032c29-1392-4aa9-9df9-84a09a3cfbf4?key=fc522de4-4794-4b72-8e16-a83cf1f1f8fd)
