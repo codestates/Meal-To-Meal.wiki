@@ -47,7 +47,7 @@
 <img src="https://user-images.githubusercontent.com/83822798/146716687-5ba806c4-29ed-41d5-8e8c-2859afa9d142.gif" />
 </details>
 <details> 
-<summary>MyPage 마이페이지</summary>
+<summary>MyPage 마이페이지 (회원정보 수정)</summary>
 <img src="https://user-images.githubusercontent.com/83822798/146716582-cc58a37c-b884-4ca3-b387-4bfd981ee6b0.gif" />
 </details>
 <details> 
@@ -59,7 +59,7 @@
 <img src="https://user-images.githubusercontent.com/83822798/146716551-b49d49a1-e0fb-44cc-8f5e-91844e1ce50d.gif" />
 </details>
 <details> 
-<summary>FixStore 사장님 가게 수정/삭제 페이지</summary>
+<summary>FixStore 사장님 가게 정보 수정/삭제</summary>
 <img src="https://user-images.githubusercontent.com/83822798/146716343-e4f08c1b-31fd-4bfb-92d7-04a2434d4adf.gif" />
 </details>
 
