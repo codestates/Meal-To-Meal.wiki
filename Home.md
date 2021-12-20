@@ -13,3 +13,5 @@
 - 내가 기부한 음식, 내가 남긴 리뷰를 모아볼 수 있어요
 
 배포주소 (www.mealtomeal.shop)
+ID: admin@gmail.com
+P/W: asdf1234
