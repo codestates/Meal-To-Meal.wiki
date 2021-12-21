@@ -1,4 +1,4 @@
-- [API 문서 Gitbook 링크](https://seojung19.gitbook.io/meal-to-meal_api-docs)
+- [API 문서 Gitbook 링크](https://seojung19.gitbook.io/meal-to-meal_api-docs/)
 
 # User 
 ![emailcheck](https://user-images.githubusercontent.com/77934912/146549330-2017a9e0-d33f-4eb0-bd81-857400ffbf9a.PNG)
