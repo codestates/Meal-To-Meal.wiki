@@ -192,50 +192,36 @@
             <li> 라우터, 컨트롤러 구성</li>
             <li> sequelizerc 설정, migrations, models, seeders 구성, associations 설정</li>
             </ul>
-          </ul>
-          <ul>
             <li>auth 컨트롤러</li>
             <ul>
             <li> jwt를 사용한 토큰 검증 </li>
             <li> kakao oauth 소셜 로그인 </li>
             <li> twilio를 사용한 휴대폰 인증 </li>
             </ul>
-          </ul>
-          <ul>
             <li> 카트 컨트롤러</li>
             <ul>
             <li> 카트 등록 </li>
             <li> 카트 조회 </li>
             </ul>
-          </ul>
-          <ul>
             <li> 메뉴 컨트롤러 </li>
             <ul>
             <li> 메뉴 조회 </li>
             </ul>
-          </ul>
-          <ul>
             <li> 리뷰 컨트롤러 </li>
             <ul>
             <li> 리뷰 등록 </li>
             <li> 리뷰 조회 </li>
             </ul>
-          </ul>
-          <ul>
             <li> 서치 컨트롤러 </li>
             <ul>
             <li> 지도 서치바에서 가게명, 주소, 카테고리로 검색 기능 </li>
             </ul>
-          </ul>
-          <ul>
             <li> 스토어 컨트롤러 </li>
             <ul>
             <li> 가게 조회 </li>
             <li> 사장님 페이지 가게 조회 </li>
             <li> 사장님 페이지 가게 수정 시 메뉴 삭제 </li>
             </ul>
-          </ul>
-          <ul>
             <li> 유저 컨트롤러 </li>
             <ul>
             <li> 회원가입, 로그인, 로그아웃, 회원탈퇴 </li>
@@ -243,15 +229,11 @@
             <li> 이메일, 닉네임 중복 검사 </li>
             <li> 비밀번호 수정, 닉네임 수정 </li>
             </ul>
-          </ul>
-          <ul>
             <li> 유저밀(예약내역) 컨트롤러 </li>
             <ul>
             <li> 유저밀 등록 </li>
             <li> 유저밀 조회 </li>
             </ul>
-          </ul>
-          <ul>
             <li> 이벤트 스케줄러 </li>
             <ul>
             <li> 유저 today_used 컬럼 자정에 초기화되게 이벤트 스케줄러 등록 </li>
