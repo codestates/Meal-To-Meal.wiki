@@ -24,7 +24,7 @@
 </details>
 <details> 
 <summary>Phone Verification 휴대폰 인증</summary>
-<img src="https://user-images.githubusercontent.com/83822798/146716642-9e56a57d-a976-46f1-bac1-91e7a00392e8.gif" />
+<img src="https://user-images.githubusercontent.com/83822798/146871182-8d14feb0-0e18-406a-a565-3b4adf77e834.gif" />
 </details>
 <details> 
 <summary>ShareCart 나눔카트</summary>
