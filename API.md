@@ -1,50 +1,45 @@
 - [API 문서 Gitbook 링크](https://seojung19.gitbook.io/meal-to-meal_api-docs/)
 
 # User 
-![emailcheck](https://user-images.githubusercontent.com/77934912/146549330-2017a9e0-d33f-4eb0-bd81-857400ffbf9a.PNG)
-![nicknamecheck](https://user-images.githubusercontent.com/77934912/146549402-d0ba3b42-e9e8-427e-9d41-41b7c4c493f9.PNG)
-![signup](https://user-images.githubusercontent.com/77934912/146549465-22e27c55-36c2-4fb7-92a3-5523bb7d50ef.PNG)
-![login](https://user-images.githubusercontent.com/77934912/146549479-d150dd6e-95f6-451c-ae8b-3b8d0ea2c43e.PNG)
-![logout](https://user-images.githubusercontent.com/77934912/146549481-fc510f9e-7a19-4552-8573-38caec388fc4.PNG)
-![getmypage](https://user-images.githubusercontent.com/77934912/146549530-b629d766-ce25-4997-ac6f-e87cf18134e9.PNG)
-![putnickname](https://user-images.githubusercontent.com/77934912/146549535-0fb5330c-6c95-454f-83cc-0d04274f83d1.PNG)
-![putpassword](https://user-images.githubusercontent.com/77934912/146549538-a6bc8820-b65a-4f1b-a648-757aa6772a85.PNG)
-![withdrawl](https://user-images.githubusercontent.com/77934912/146549544-059787a8-4c36-4566-8dcb-9d56881f7912.PNG)
+![deleteuserinfo](https://user-images.githubusercontent.com/77934912/146860940-3abe57b5-9364-48c5-8cf5-26f25b9a72c6.PNG)
+![emailcheck](https://user-images.githubusercontent.com/77934912/146860946-70087e34-859d-4447-924e-076ec020ee95.PNG)
+![getuserinfo](https://user-images.githubusercontent.com/77934912/146860948-c4c0c4bc-9e02-4071-b71c-bcf6a9cce0b1.PNG)
+![login](https://user-images.githubusercontent.com/77934912/146860951-df3de007-9dba-48c0-b8c2-64f00cd49fa6.PNG)
+![logout](https://user-images.githubusercontent.com/77934912/146860953-cf66a08b-98fe-471f-b864-fcdf6a58e84d.PNG)
+![nicknamecheck](https://user-images.githubusercontent.com/77934912/146860955-084339d2-021e-48c9-a570-f6b0b27eeaa9.PNG)
+![putuserinfo](https://user-images.githubusercontent.com/77934912/146860956-f06b06ca-d551-4151-b4a1-bdcc0d803740.PNG)
+![signup](https://user-images.githubusercontent.com/77934912/146860958-ded97759-1671-4613-83e6-7bf4d94b3056.PNG)
 
 # Store
-![storedelete](https://user-images.githubusercontent.com/77934912/146569261-d306f97e-8be7-433e-bf1c-1498e0a9f41d.PNG)
-![storeget](https://user-images.githubusercontent.com/77934912/146569266-7253db4d-8a6a-4536-85b0-887a607ce152.PNG)
-![storepost](https://user-images.githubusercontent.com/77934912/146569268-43a93430-a797-46e9-8022-1dc180608d09.PNG)
-![storeput](https://user-images.githubusercontent.com/77934912/146569269-3a943b4a-cc66-4387-93ed-849e0e730cda.PNG)
+![putstore](https://user-images.githubusercontent.com/77934912/146861058-664cfb44-7fa2-454d-9a42-64765c0598a7.PNG)
+![deletestore](https://user-images.githubusercontent.com/77934912/146861062-75b4922e-995e-48fc-b685-40062b706011.PNG)
+![getstore](https://user-images.githubusercontent.com/77934912/146861063-1dfce7bd-5d47-4a28-9730-0db1e74d0dc8.PNG)
+![poststore](https://user-images.githubusercontent.com/77934912/146861066-abf5690c-fa97-4fcf-9301-3494ed741105.PNG)
 
 # Menu
-![getmenu](https://user-images.githubusercontent.com/77934912/146569311-a3dbc7af-11bb-4362-b7ae-54da3ce9e435.PNG)
-![menudelete](https://user-images.githubusercontent.com/77934912/146569314-8af23493-103a-4ffc-8933-19a7a744c463.PNG)
-![menupost](https://user-images.githubusercontent.com/77934912/146569318-52ca9aeb-12b8-4333-89f4-81d7aa6941fc.PNG)
+![getmenu](https://user-images.githubusercontent.com/77934912/146861125-ba91dc9f-63e7-4567-aa75-17df76e2c78d.PNG)
 
 # Cart
-![cartget](https://user-images.githubusercontent.com/77934912/146569419-1c954ff4-f997-4a37-b128-62a2cd73df79.PNG)
-![cartpost](https://user-images.githubusercontent.com/77934912/146569425-3c8f3ea5-b63b-4dd0-a45b-15a31398d254.PNG)
+![getcart](https://user-images.githubusercontent.com/77934912/146861199-4edb6490-ad56-4e6e-a481-601bb44db6ce.PNG)
+![postsharecart](https://user-images.githubusercontent.com/77934912/146861201-e3821f8e-b2b6-44ee-9c73-67bbd62f4762.PNG)
 
 # Review 
-![getstorereview](https://user-images.githubusercontent.com/77934912/146569440-0f61f646-dcfd-4493-99ce-fd44b5e2290c.PNG)
-![getuserreview](https://user-images.githubusercontent.com/77934912/146569444-d1d1f8fb-f584-4e0b-a53d-6417daa5b18e.PNG)
-![reviewpost](https://user-images.githubusercontent.com/77934912/146569447-564394cf-22e0-4d11-bc8b-93bdf3a18d36.PNG)
-
+![getreview](https://user-images.githubusercontent.com/77934912/146861255-4ae3ad1a-3481-454f-9d67-77b02fe3fb36.PNG)
+![reviewpost](https://user-images.githubusercontent.com/77934912/146861261-0c13b807-5278-4e75-bbb9-223de25af5eb.PNG)
 
 # UserMeal
-![getmeal](https://user-images.githubusercontent.com/77934912/146569488-ec951b26-b8c7-428f-bfea-1b967430fa78.PNG)
-![mealpost](https://user-images.githubusercontent.com/77934912/146569492-94827206-a878-4d60-996d-c82dbcba7db5.PNG)
+![postusermeal](https://user-images.githubusercontent.com/77934912/146861303-b9eeb1b4-9f3d-43a7-a5ff-b037b89b2c0e.PNG)
+![getusermeal](https://user-images.githubusercontent.com/77934912/146861309-4c295710-5e7d-4a54-bf2d-9a7b857793ff.PNG)
 
 # Search
-![searchget](https://user-images.githubusercontent.com/77934912/146569709-5bf99bbb-de9f-4bcb-9372-bbac7de75ab0.PNG)
+![getkeyword](https://user-images.githubusercontent.com/77934912/146861389-c4a3d898-6c38-47f1-b552-2969dae05f7f.PNG)
 
 # Auth
-![auth](https://user-images.githubusercontent.com/77934912/146569649-b9efabf4-a5a9-4d83-9800-d48073a03ce9.PNG)
-![kakaoauth](https://user-images.githubusercontent.com/77934912/146569654-3c7b74af-ddb7-4c91-9f40-7e6a048fe3f5.PNG)
-![phoneverification](https://user-images.githubusercontent.com/77934912/146569656-677f3f80-3940-489a-88d9-77a3b7dc2c0d.PNG)
+![phoneverification](https://user-images.githubusercontent.com/77934912/146861358-e6ee40a1-2ca4-4840-9100-c158ef66698d.PNG)
+![auth](https://user-images.githubusercontent.com/77934912/146861360-b963f7e9-e970-4b81-ba0c-b34c41468ee2.PNG)
+![kakaologin](https://user-images.githubusercontent.com/77934912/146861362-e937fc43-b79c-4301-b5ef-2400de17df27.PNG)
 
 # Payment
-![payment](https://user-images.githubusercontent.com/77934912/146569696-3ac3dba6-4154-4c92-9fee-00b5e0454b87.PNG)
+![payments](https://user-images.githubusercontent.com/77934912/146861394-117869c9-6a4e-4988-8c35-920b96ec1ccb.PNG)
 
 
