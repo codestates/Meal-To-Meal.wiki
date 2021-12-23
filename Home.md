@@ -1,5 +1,5 @@
 ## LOGO 
-![2021-11-24__10 46 13-removebg-preview](https://user-images.githubusercontent.com/83822798/143395528-229796bd-bddd-4e13-8562-cce937023874.png)
+![스크린샷 2021-11-24 오후 10 46 13](https://user-images.githubusercontent.com/83822798/147181108-e17903b3-8c7a-4878-88a6-9d79113dd641.png)
 
 ## 🍰About
 ### 내가 먹은 맛있는 한 끼를 다른 사람에게도 나눌 수 있는
